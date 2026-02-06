@@ -1,0 +1,97 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+img{
+    width: 100%;
+}
+header .divHF{
+    position:fixed;
+    top: 0;
+}
+.divHF{
+    background-color: #195774 !important;
+    text-align: center;
+    color: white;
+    font-size: 40px;
+    width: 100%;
+}
+.banner-puppies{
+    margin-top: 46px;
+}
+.puppyMissing{
+    text-align: center;
+    background-color: rgb(237, 65, 99);
+    display: none;
+}
+.morePuppy{
+    font-size: 40px;
+    text-align: center;
+}
+footer .divHF{
+    padding: 100px 0;
+}
+.container{
+    width: 80%;
+    margin: 0px auto;
+}
+.col-12 {
+    margin: 15px auto;
+    width: 90%;
+}
+@media(min-width: 768px){
+    .puppyMissing{
+        display: block;
+    }
+    .puppyMissing div{
+        padding: 48px;
+        font-size: 30px;
+    }
+    .row {
+    display: flex;
+    justify-content: space-between;
+    }
+    .col-md-4 {
+        width: 30%;
+    }
+    .col-md-6 {
+        width: 45%;
+    }
+}
+@media(min-width: 992px){
+    .puppyMissing{
+        display: block !important;
+        background-color: yellowgreen;
+    }
+    .puppyMissing div{
+        padding: 50px;
+        font-size: 48px;
+        color: red;
+    }
+    .puppyMissing:hover{
+        border-radius: 0% 50%;
+        background-image: url("../images/cuteDog.jpg");
+        background-size: 100%;
+    }
+}
+@media(min-width: 1200px){
+    .puppyMissing{
+        display: block;
+        background-color: rgb(237, 65, 99);
+    }
+    .puppyMissing div{
+        padding: 55px;
+        font-size: 50px;
+        color: blue;
+        }
+    }
+    @media(min-width: 1400px){
+    .puppyMissing{
+        display: block;
+        background-color: yellowgreen;
+    }
+    .puppyMissing div{
+        padding: 60px;
+        font-size: 55px;
+    }
+}
