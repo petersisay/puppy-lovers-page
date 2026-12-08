@@ -46,12 +46,7 @@ This project focuses on \*\*basic responsive design, layout alignment, and image
 \- HTML5  
 
 \- CSS3  
-
-\- No JavaScript  
-
-\- No external frameworks  
-
-
+
 ---
 
 
